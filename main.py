@@ -53,7 +53,7 @@ while running:
         for sprite2 in shots:
             if sprite.collides_with(sprite2):
                 log_event("asteroid_shot")
-                sprite.kill()
+                sprite.split()
                 sprite2.kill()
     for sprite in drawable:
         sprite.draw(screen)
